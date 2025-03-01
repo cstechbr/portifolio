@@ -80,9 +80,9 @@ const About = () => {
             <li className={styles.boxText}>
               <span>Região: </span> {about.country}.
             </li>
-            <li>
+            <li className={styles.boxTextBio}>
               <span>Bio: </span>
-              {about.about.split("\n").map((line, index) => (
+              {about.about.split("\n",).map((line, index) => (
                 <p key={index}>{line}</p>
               ))}
             </li>
