@@ -56,7 +56,7 @@ const About = () => {
       <div className={styles.boxHome}>
         <motion.div {...motionProps(-100, 0)} className={styles.boxImg}>
           <Image
-            src="/caique-sousa2.jpg"
+            src="/caique-sousa2.png"
             alt="Caique Sousa"
             width={150}
             height={225}

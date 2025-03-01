@@ -78,24 +78,32 @@ p,
 
 .btnUpTopo {
   width: 100%;
-  max-width: 55px;
+  max-width: 50px;
   color: #ffffff;
-  font-size: 40px;
+  font-size: 35px;
   display: flex;
   justify-content: center;
   margin-bottom: 10px;
-  padding:5px 0px 0px 0px;
+  padding:0px 0px 0px 0px;
   cursor: pointer;
   position: fixed;
   right: 25px;
   bottom: 0;
   z-index: 2;
-  background-color: #000000;
+  background-color: #000000b6;
   border-radius: 50%;
   border: 1px solid #ffffff;
+  a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0px 0px 5px 0px;
+    margin: 0px 0px 0px 0px;
+  }
   &:hover {
       color: $lightBlack;
-      background-color: #ffffff;
+      background-color: #ffffffd6;
   }
 
   @include device(tablet) {
