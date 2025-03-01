@@ -33,28 +33,16 @@ export const about = {
 
 export const project = [
   {
+    title: "Utilizi BR",
+    url: "https://utilizibr.com.br/",
+    description: "Aqui você encontra várias ferramentas úteis para o seu dia a dia.",
+	skills : "React Js • Next Js • Tailwind • Javascript",
+  },
+  {
     title: "B3",
     url: "https://www.acervob3.com.br/",
     description: "Site de consulta de documentos da B3",
 	skills : "React Js • Next Js • Sass • Javascript",
-  
-    // skills: [
-    //   {
-    //     skill: "REACT JS",
-    //   },
-    //   {
-    //     skill: "NEXT JS",
-    //   },
-    //   {
-    //     skill: "JS",
-    //   },
-    //   {
-    //     skill: "Frame Motion",
-    //   },
-    //   {
-    //     skill: "Three JS",
-    //   },
-    // ],
   },
   {
     title: "Safita Store",

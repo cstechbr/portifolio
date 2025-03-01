@@ -45,14 +45,14 @@ const Project = () => {
                 <a href={project.url} 
                 target="_blank" 
                 className={styles.btnProject} 
-                title={[`Veja o projeto`, `${project.title}`]}>Veja o projeto</a>
+                title={[`Visualizar ${project.title}`]}>Visualizar</a>
             </div>
         </motion.li>
     ));
 
     return (
     <section id='project' className={styles.project}>
-        <h2>Projetos Web</h2>
+        <h2>Projetos</h2>
         <div className={styles.content}>
             <ul>
                 {projectList}

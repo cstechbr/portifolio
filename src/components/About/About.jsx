@@ -58,8 +58,8 @@ const About = () => {
           <Image
             src="/caique-sousa2.jpg"
             alt="Caique Sousa"
-            width={200}
-            height={300}
+            width={150}
+            height={225}
           />
         </motion.div>
         <motion.div {...motionProps(100, 0)} className={styles.boxText}>
@@ -74,11 +74,11 @@ const About = () => {
             <li className={styles.boxSocial}>
               {renderSocial}
             </li>
-            <li>
-              <span>Região: </span> {about.country}.
-            </li>
-            <li>
+            <li className={styles.boxText}>
               <span>Profissão: </span> {about.profission}.
+            </li>
+            <li className={styles.boxText}>
+              <span>Região: </span> {about.country}.
             </li>
             <li>
               <span>Bio: </span>
