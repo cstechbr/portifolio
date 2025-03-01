@@ -1,0 +1,119 @@
+@import '@/styles/variables.scss';
+@import '@/styles/mixins.scss';
+
+.homeSession {
+    @include max-width;
+    margin: 0;
+    padding: 0;
+    .boxHome {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-direction: row;
+        gap: 2rem;
+        .boxImg {
+            width: 450px;
+            display: flex;
+            justify-content: flex-end;
+            padding: 0;
+            margin: 0;
+            img {
+                border-radius: 20px;
+            }
+        }
+        .boxText {
+            width: 100%;
+            max-width: 700px;
+            text-align: left;
+            padding: 0px;
+            margin-right: 15px;
+            h2 {
+                font-size: 3.3rem;
+                color: #ffffff;
+                font-weight: bolder;
+            }
+            ul>li{
+                font-size: 1.5rem;
+                color: #ffffff;
+                font-weight: 700;
+                text-align: justify;
+                padding: 10px 0px;
+            }
+            ul>li>span{
+                font-size: 1.8rem;
+                font-weight: 900;
+            }
+
+            .boxSocial{
+                width: 100%;
+                max-width: 150px;
+                font-size: 2rem;
+                padding: 20px 0px 10px 0px;
+                list-style: none;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 1.8rem;
+
+                i:hover{
+                    color: $lightBlack;
+                }
+            }
+        }
+    }
+}
+
+@include device(notebook) {
+    .homeSession{
+        .boxHome{
+            .boxText{
+                padding: 0px 13px 0px 13px;
+                h2{
+                    font-size: 3rem;
+                }
+                ul>li>span{
+                    font-size: 1.4rem;
+                }
+                ul>li{
+                    font-size: 1.4rem;
+                    line-height: 1.7rem;
+                }
+            }
+        }
+    }
+}
+
+@include device(tablet) {
+    .homeSession{
+        .boxHome{
+            flex-direction: column;
+            align-items: center;
+            .boxImg{
+                justify-content: center;
+            }
+            .boxText{
+                text-align: center;
+                padding: 0px 13px 0px 13px;
+                .boxSocial{
+                    justify-content: center;
+                    margin: 0 auto;
+                }
+            }
+        }
+    }
+}
+
+@include device(mobile) {
+    .homeSession{
+        .boxHome{
+            .boxText{
+                .boxSocial{
+                    justify-content: center;
+                    margin: 0 auto;
+                }
+            }
+        }
+    }
+}
