@@ -1,9 +1,9 @@
-import About from '@/Components/About/About';
-import BtnBack from '@/Components/BtnBack/BtnBack';
-import Contact from '@/Components/Contact/Contact';
-import Footer from '@/Components/Footer/Footer';
-import Navbar from '@/Components/Navbar/Navbar';
-import Project from '@/Components/Project/Project';
+import About from '../components/About/About';
+import BtnBack from '@/components/BtnBack/BtnBack';
+import Contact from '@/components/Contact/Contact';
+import Footer from '@/components/Footer/Footer';
+import Navbar from '@/components/Navbar/Navbar';
+import Project from '@/components/Project/Project';
 import Head from 'next/head';
 
 export default function Home() {
