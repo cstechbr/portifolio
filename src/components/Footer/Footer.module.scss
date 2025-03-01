@@ -2,7 +2,7 @@
 @import '@/styles/mixins.scss';
 
 .footer {
-  @include max-width;
+  // @include max-width;
   display: flex;
   justify-content: center;
   padding-bottom: 20px;
