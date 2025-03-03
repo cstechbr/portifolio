@@ -36,7 +36,7 @@ export const project = [
     title: "Utilizi BR",
     url: "https://utilizibr.com.br/",
     description: "Aqui você encontra várias ferramentas úteis para o seu dia a dia.",
-	skills : "React Js • Next Js • Tailwind • Javascript",
+	skills : "React Js • Next Js • Tailwind • Javascript • PWA • Frame Motion",
   },
   {
     title: "Game Counter BR",
@@ -158,7 +158,7 @@ export const project = [
 ];
 
 export const footer = {
-  copy: " © Copyright CS Tech - Todos os direitos reservados - Desenvolvido por: CS Tech",
+  copy: `© Copyright ${new Date().getFullYear()}  CS Tech - Todos os direitos reservados - Desenvolvido por: CS Tech`,
   social: [
     {
       name: "Linkedin",
