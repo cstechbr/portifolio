@@ -39,6 +39,12 @@ export const project = [
 	skills : "React Js • Next Js • Tailwind • Javascript",
   },
   {
+    title: "Game Counter BR",
+    url: "https://gamecounterbr.vercel.app/",
+    description: "Um aplicativo pwa para ajudar no controle de partidas de jogos como Magic, Pokemon TCG, Xadrez, e muitos outros.",
+	skills : "React Js • Next Js • Tailwind • Javascript • PWA • Frame Motion • Three Js",
+  },
+  {
     title: "B3",
     url: "https://www.acervob3.com.br/",
     description: "Site de consulta de documentos da B3",
