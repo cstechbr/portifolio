@@ -40,7 +40,7 @@ export const project = [
   },
   {
     title: "Game Counter BR",
-    url: "https://gamecounterbr.vercel.app/",
+    url: "https://www.gamecounterbr.com.br/",
     description: "Um aplicativo pwa para ajudar no controle de partidas de jogos como Magic, Pokemon TCG, Xadrez, e muitos outros.",
 	skills : "React Js • Next Js • Tailwind • Javascript • PWA • Frame Motion • Three Js",
   },
